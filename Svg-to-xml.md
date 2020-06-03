@@ -1,0 +1,1 @@
+https://inloop.github.io/svg2android/
